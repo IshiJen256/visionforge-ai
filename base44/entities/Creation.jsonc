@@ -1,0 +1,69 @@
+{
+  "name": "Creation",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "A short title for the creation"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "image",
+        "video"
+      ],
+      "default": "image"
+    },
+    "prompt": {
+      "type": "string",
+      "description": "The text prompt used to generate the creation"
+    },
+    "enhanced_prompt": {
+      "type": "string",
+      "description": "The AI-enhanced version of the prompt"
+    },
+    "negative_prompt": {
+      "type": "string"
+    },
+    "style": {
+      "type": "string",
+      "default": "realistic"
+    },
+    "aspect_ratio": {
+      "type": "string",
+      "default": "1:1"
+    },
+    "media_url": {
+      "type": "string",
+      "description": "URL to the generated image or video"
+    },
+    "camera_movement": {
+      "type": "string"
+    },
+    "duration": {
+      "type": "number"
+    },
+    "is_favorite": {
+      "type": "boolean",
+      "default": false
+    },
+    "folder": {
+      "type": "string",
+      "default": "Uncategorized"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "published"
+      ],
+      "default": "draft"
+    }
+  },
+  "required": [
+    "title",
+    "type",
+    "prompt",
+    "media_url"
+  ]
+}

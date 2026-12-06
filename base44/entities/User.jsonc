@@ -1,0 +1,49 @@
+{
+  "name": "User",
+  "type": "object",
+  "properties": {
+    "role": {
+      "type": "string",
+      "description": "The role of the user in the app",
+      "enum": [
+        "admin",
+        "user"
+      ],
+      "default": "user"
+    },
+    "plan": {
+      "type": "string",
+      "description": "Subscription plan",
+      "enum": [
+        "free",
+        "pro"
+      ],
+      "default": "free"
+    },
+    "subscription_status": {
+      "type": "string",
+      "description": "Current subscription status",
+      "enum": [
+        "none",
+        "active",
+        "canceled"
+      ],
+      "default": "none"
+    },
+    "usage_date": {
+      "type": "string",
+      "description": "YYYY-MM-DD of the current usage window"
+    },
+    "image_count": {
+      "type": "number",
+      "default": 0
+    },
+    "video_count": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": [
+    "role"
+  ]
+}
